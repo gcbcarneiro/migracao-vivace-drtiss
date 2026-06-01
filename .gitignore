@@ -1,0 +1,32 @@
+# Resultados e dados de execução
+resultados_migracao.csv
+laudos_reprocessar.csv
+*.csv
+
+# Configurações locais com credenciais
+.env
+config.local.*
+secrets.*
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
